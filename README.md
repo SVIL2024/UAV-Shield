@@ -127,7 +127,5 @@ This work was supported by the Department of Education of Liaoning Province unde
 ---
 
 
-  note={Submitted to Expert Systems with Applications},
-  year={2026}
-}
+
 ```
