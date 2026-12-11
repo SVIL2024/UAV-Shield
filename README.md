@@ -6,7 +6,7 @@ Official PyTorch implementation of:
 > Hejin Wang, Lixian Yan, Jiaxin Wang, and Shifeng Li\*  
 > *Bohai University, Jinzhou 121013, China*  
 > (\*Corresponding author: `limax_2008@outlook.com`)  
-> *Submitted to Expert Systems with Applications.*
+
 
 ---
 
@@ -126,14 +126,7 @@ This work was supported by the Department of Education of Liaoning Province unde
 
 ---
 
-## Citation
 
-The paper is currently submitted to *Expert Systems with Applications*. If you find this code useful in your research, please consider citing:
-
-```bibtex
-@misc{wang2026uavshield,
-  title={UAV-Shield: Aerial Video Anomaly Detection under Corruptions and Adversarial Perturbations via Position-Aware Appearance Memory},
-  author={Wang, Hejin and Yan, Lixian and Wang, Jiaxin and Li, Shifeng},
   note={Submitted to Expert Systems with Applications},
   year={2026}
 }
